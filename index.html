@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>계산왕 이은우</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="app-header">
+        <h1>계산왕 이은우</h1>
+        <p class="subtitle">레벨을 올리고 드릴로 실력을 키워요</p>
+      </header>
+
+      <section id="start-screen" class="card screen active">
+        <p id="current-level-label" class="badge">현재 레벨: 1</p>
+        <h2>덧셈 퀴즈를 시작해볼까요?</h2>
+        <p class="muted">10문제를 풀고 레벨 판정을 받아요.</p>
+        <div class="start-actions">
+          <button id="start-quiz-btn" class="btn btn-primary">퀴즈 시작</button>
+          <button id="reset-progress-btn" class="btn btn-danger">초기화</button>
+        </div>
+      </section>
+
+      <section id="quiz-screen" class="card screen" aria-live="polite">
+        <div class="quiz-top">
+          <p id="mode-label" class="badge">모드: 퀴즈</p>
+          <p id="progress-label" class="badge">문제 1 / 10</p>
+        </div>
+
+        <h2 id="question-text" class="question">1 + 1 = ?</h2>
+
+        <div id="choices" class="choices"></div>
+
+        <p id="feedback" class="feedback" role="status"></p>
+
+        <button id="next-btn" class="btn btn-secondary" disabled>다음 문제</button>
+      </section>
+
+      <section id="result-screen" class="card screen">
+        <h2 id="result-title">퀴즈 결과</h2>
+        <p id="result-score" class="result-score"></p>
+        <p id="result-message" class="muted"></p>
+        <div id="result-actions" class="actions"></div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
